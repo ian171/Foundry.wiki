@@ -1,3 +1,5 @@
+### 示范方块
+```java
 package com.example.yourplugin.blocks;
 
 import cn.epicmc.foundry.api.annotations.Foundry;
