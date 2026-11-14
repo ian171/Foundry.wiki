@@ -826,6 +826,23 @@ public class FluidStack {
     }
 }
 ```
+---
+## NBT序列化
+
+### 使用NBTUtil创建NBT
+
+``` java
+private void saveLocation(PersistentDataContainer container, Location loc) {
+        if (loc.getWorld() != null) {
+            NBTUtil.setString(container, "world", loc.getWorld().getUID().toString());
+        }
+        NBTUtil.setDouble(container, "x", loc.getX());
+        NBTUtil.setDouble(container, "y", loc.getY());
+        NBTUtil.setDouble(container, "z", loc.getZ());
+        NBTUtil.setFloat(container, "yaw", loc.getYaw());
+        NBTUtil.setFloat(container, "pitch", loc.getPitch());
+    }
+```
 
 ---
 
